@@ -12,7 +12,7 @@ enum ScreensView {
 }
 
 struct ContentView: View {
-    @State var selectedItem: Int? = 6
+    @State var selectedItem: Int? = nil
     
     @State private var currentScreen: ScreensView = .first
     var body: some View {
